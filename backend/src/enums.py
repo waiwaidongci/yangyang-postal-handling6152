@@ -17,3 +17,16 @@ class RunState(StrEnum):
 class Verdict(StrEnum):
     APPROVE = "approve"
     REJECT = "reject"
+
+
+class Source(StrEnum):
+    """How a machine's label or stop report reached the floor ledger."""
+
+    ONLINE = "online"
+    OFFLINE = "offline"
+
+
+class VersionStatus(StrEnum):
+    INSTALLED = "installed"
+    REJECTED = "rejected"
+    SUPERSEDED = "superseded"
